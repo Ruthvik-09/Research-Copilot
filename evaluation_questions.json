@@ -1,0 +1,14 @@
+[
+    {
+        "question": "What is the average maturity of a follicle?",
+        "expected": "ANSWERABLE"
+    },
+    {
+        "question": "What is the capital of Japan?",
+        "expected": "UNANSWERABLE"
+    },
+    {
+        "question": "What is the function of granulosa cells?",
+        "expected": "INSUFFICIENT_CONTEXT"
+    }
+]
